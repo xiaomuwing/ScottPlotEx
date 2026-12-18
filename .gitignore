@@ -20,3 +20,15 @@ TestResults/
 ## 其它
 *.log
 *.tmp
+
+## NuGet 包缓存
+packages/
+
+## 测试生成的截图
+docs/demo-*.png
+artifacts/context-menu.png
+
+## 本地工具与索引状态
+.agent/
+.aim/
+.kortex/
